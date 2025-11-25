@@ -1,0 +1,20 @@
+{
+  "name": "cypresstest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "report:json": "cypress run --reporter json --reporter-options output=cypress/reports/result.json",
+    "report:html": "node scripts/buildHtmlReport.js",
+    "test": "npm run report:json && npm run report:html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.7.0",
+    "cypress-mochawesome-reporter": "^4.0.2"
+  }
+}

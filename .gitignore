@@ -1,0 +1,11 @@
+node_modules/
+cypress/screenshots/
+cypress/videos/
+cypress/reports/html/.jsons/
+cypress/reports/html/assets/
+cypress/reports/html/index.html
+cypress/reports/html/index.json
+cypress/reports/html/index_*.html
+cypress/reports/html/screenshots/
+.DS_Store
+*.log
